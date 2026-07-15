@@ -1,9 +1,7 @@
-import "./EditProfile.css";
-
 function EditProfile() {
   return (
     <>
-      <h1>ESTFE-X</h1>
+      <h2>EditProfile</h2>
     </>
   );
 }
